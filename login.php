@@ -53,6 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     $_SESSION['email'] = $user['email'];
                     $_SESSION['user_name'] = $user['full_name'] ?? $user['username'];
                     $_SESSION['logged_in'] = true;
+                    $_SESSION['user_type'] = 'admin';
                     $_SESSION['login_time'] = time();
                     
                     // Update last login time

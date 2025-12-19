@@ -73,22 +73,42 @@ body {
     color: #3498db;
 }
 
+/* Login Buttons Container */
+.login-buttons {
+    display: flex;
+    gap: 0.75rem;
+    margin-left: 1rem;
+}
+
 /* Login Button */
 .login-btn {
-    background-color: #3498db;
     color: #fff;
     padding: 0.6rem 1.5rem;
     border-radius: 5px;
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
-    margin-left: 1rem;
+    white-space: nowrap;
 }
 
-.login-btn:hover {
+.admin-login-btn {
+    background-color: #3498db;
+}
+
+.admin-login-btn:hover {
     background-color: #2980b9;
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+}
+
+.line-login-btn {
+    background-color: #27ae60;
+}
+
+.line-login-btn:hover {
+    background-color: #229954;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(39, 174, 96, 0.3);
 }
 
 /* Hamburger Menu */
@@ -130,12 +150,19 @@ body {
         margin: 1rem 0;
     }
 
-    .login-btn {
+    .login-buttons {
         position: fixed;
-        top: 15px;
+        top: 12px;
         right: 70px;
         z-index: 1001;
         margin-left: 0;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .login-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
     }
 
     .hamburger {

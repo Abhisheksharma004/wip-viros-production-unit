@@ -35,7 +35,10 @@
                 </li>
             </ul>
             
-            <a href="login.php" class="login-btn">Login</a>
+            <div class="login-buttons">
+                <a href="line_login.php" class="login-btn line-login-btn">Line Login</a>
+                <a href="login.php" class="login-btn admin-login-btn">Admin Login</a>
+            </div>
             
             <div class="hamburger">
                 <span class="bar"></span>

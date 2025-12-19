@@ -16,6 +16,14 @@
             <i class="fas fa-list"></i>
             <span>Line Management</span>
         </a>
+        <a href="part-management.php" class="nav-item <?php echo ($current_page ?? '') == 'part-management' ? 'active' : ''; ?>">
+            <i class="fas fa-cogs"></i>
+            <span>Part Management</span>
+        </a>
+        <a href="stages-management.php" class="nav-item <?php echo ($current_page ?? '') == 'stages-management' ? 'active' : ''; ?>">
+            <i class="fas fa-tasks"></i>
+            <span>Stages Management</span>
+        </a>
     </nav>
 
     <div class="sidebar-footer">
